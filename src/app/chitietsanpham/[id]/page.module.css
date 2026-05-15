@@ -1,0 +1,380 @@
+/* --- TỔNG THỂ & CONTAINER --- */
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* --- HEADER & NAVBAR --- */
+  .header {
+    width: 100%;
+    background-color: #1f2a38;
+    padding: 15px 30px;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .navLeft a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  
+  .navLeft a:hover {
+    text-decoration: underline;
+  }
+  
+  .navRight h3 {
+    color: white;
+    margin: 0;
+  }
+  
+  /* --- DANH SÁCH SẢN PHẨM (GRID) --- */
+  .item2 {
+    padding: 40px 20px;
+  }
+  
+  .mainContent {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cột trên PC */
+    gap: 25px;
+  }
+  
+  /* --- CARD SẢN PHẨM --- */
+  .product {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    transition: 0.3s;
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  }
+  
+  .productLink {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  
+  .mainProduct {
+    text-align: center;
+  }
+  
+  .productImage {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+  
+  .productImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  
+  .productName h5 {
+    font-size: 15px;
+    margin: 10px 0;
+    color: #222;
+  }
+  
+  /* --- GIÁ CẢ --- */
+  .productPrice {
+    margin: 8px 0;
+  }
+  
+  .price {
+    color: red;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .oldPrice {
+    text-decoration: line-through;
+    margin-left: 5px;
+    color: #999;
+  }
+  
+  .percent {
+    color: green;
+    margin-left: 5px;
+    font-weight: bold;
+  }
+  
+  .productRemain {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 13px;
+    margin-top: 5px;
+    color: #666;
+  }
+  
+  /* --- NÚT BẤM --- */
+  .buyButton {
+    margin-top: auto; /* Đẩy nút xuống đáy card nếu tên SP dài ngắn khác nhau */
+    text-align: center;
+    padding-top: 10px;
+  }
+  
+  .buyButton a {
+    display: inline-block;
+    padding: 8px 20px;
+    background: #111827;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .buyButton a:hover {
+    background: #374151;
+  }
+  
+  /* --- FOOTER HIỆN ĐẠI --- */
+  .footer {
+    background-color: #ffffff;
+    border-top: 1px solid #eeeeee;
+    padding: 60px 0 20px 0;
+    margin-top: 50px;
+  }
+  
+  .footerContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 1fr 1fr; 
+    gap: 30px;
+    padding: 0 20px;
+  }
+  
+  .footerTitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+  }
+  
+  .footerContent p, .contactItem p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+  
+  .footerLinks {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footerLinks li {
+    margin-bottom: 12px;
+  }
+  
+  .footerLinks a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  
+  .footerLinks a:hover {
+    color: #c00;
+    text-decoration: underline;
+  }
+  
+  .hotline {
+    font-size: 20px !important;
+    font-weight: 800;
+    color: #c00 !important;
+    display: block;
+    margin: 5px 0;
+  }
+  
+  .workTime {
+    font-size: 12px !important;
+    color: #999 !important;
+  }
+  
+  /* ICONS & LOGO */
+  .socialLinks, .ecommerceIcons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .socialIcon, .ecoItem {
+    padding: 6px 12px;
+    background: #f5f5f5;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #444;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+  }
+  
+  .socialIcon:hover, .ecoItem:hover {
+    background: #333;
+    color: #fff;
+  }
+  
+  .bctLogo {
+    margin-top: 20px;
+  }
+  
+  .copyright {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+    font-size: 13px;
+    color: #999;
+  }
+  
+  /* --- RESPONSIVE (DÀNH CHO ĐIỆN THOẠI) --- */
+  @media (max-width: 768px) {
+    .mainContent {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+  
+    .footerContainer {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  
+    .navbar {
+      flex-direction: column;
+      gap: 15px;
+    }
+  }
+  .header {
+    width: 100%;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Phần nền đỏ chứa Logo */
+  .headerTop {
+    background-color: #c00; /* Màu đỏ thương hiệu */
+    color: white;
+    padding: 10px 0;
+  }
+  
+  .headerInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+  }
+  
+  .brandName {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-align: center;
+  }
+  
+  /* Hotline & Icons */
+  .headerContact, .headerIcons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+  }
+  
+  .hotlineText {
+    font-weight: bold;
+  }
+  
+  /* Thanh Menu màu đen bên dưới */
+  .mainNav {
+    background-color: #111; /* Màu đen hoặc đỏ đậm hơn tùy hình */
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  
+  .navInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 12px 0;
+  }
+  
+  .navInner a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase; /* Viết hoa toàn bộ */
+    transition: color 0.3s;
+  }
+  
+  .navInner a:hover {
+    color: #ccc;
+  }
+  
+  /* Responsive cho mobile */
+  @media (max-width: 768px) {
+    .headerInner {
+      flex-direction: column;
+      gap: 10px;
+    }
+    .navInner {
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+  }
+  .header {
+    background-color: #c00; /* Màu đỏ thương hiệu */
+    color: white;
+  }
+  
+  .headerInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .brandName {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+  
+  .navLinks {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .navLinks a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+  }
+  

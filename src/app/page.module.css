@@ -1,0 +1,321 @@
+/* --- 1. TỔNG THỂ & CONTAINER --- */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* --- 2. HEADER SANG TRỌNG (Màu Đỏ & Đen) --- */
+.header {
+  width: 100%;
+  background-color: #c00; /* Màu đỏ thương hiệu */
+  color: white;
+}
+
+.headerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brandName {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.navLinks {
+  display: flex;
+  gap: 20px;
+}
+
+.navLinks a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.navLinks a:hover {
+  color: #ccc;
+}
+
+/* --- 3. POSTER BANNER --- */
+.heroPoster {
+  width: 100%;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+}
+
+.posterWrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.posterContent {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  z-index: 10;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* --- 4. KHU VỰC SẢN PHẨM --- */
+.mainProductArea {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.mainContent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* --- 5. CARD SẢN PHẨM --- */
+.product {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  transition: 0.3s;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.productLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.productImage {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.productImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.productName h5 {
+  font-size: 15px;
+  margin: 10px 0;
+  color: #222;
+  text-align: center;
+}
+
+/* Giá cả */
+.productPrice {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #c00;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  margin-left: 8px;
+  color: #999;
+  font-size: 14px;
+}
+
+.percent {
+  color: #206239;
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+/* Nút mua ngay */
+.buyButton {
+  margin-top: auto;
+  text-align: center;
+}
+
+.buyButton a {
+  display: block;
+  padding: 10px;
+  background: #111;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.buyButton a:hover {
+  background: #444;
+}
+
+/* --- 6. FOOTER SANG TRỌNG (Đen & Vàng Đồng) --- */
+.footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 60px 0 20px 0;
+  border-top: 1px solid #333;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 50px;
+  padding: 0 20px;
+}
+
+.footerBrand {
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #c19b67; /* Vàng đồng */
+  margin-bottom: 20px;
+}
+
+.companyName {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.footerContent p {
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #bbb;
+  line-height: 1.6;
+}
+
+.footerContent span {
+  color: #c19b67;
+  font-weight: bold;
+}
+
+.footerTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  position: relative;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.footerTitle::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background-color: #c19b67;
+}
+
+.footerLinks {
+  list-style: none;
+  padding: 0;
+}
+
+.footerLinks li {
+  margin-bottom: 12px;
+}
+
+.footerLinks a {
+  text-decoration: none;
+  color: #bbb;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footerLinks a:hover {
+  color: #c19b67;
+}
+
+.socialGroup {
+  display: flex;
+  gap: 15px;
+}
+
+.socialBtn {
+  background: transparent;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 8px 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socialBtn:hover {
+  background: #c19b67;
+  border-color: #c19b67;
+  color: #000;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #333;
+  padding-top: 25px;
+  margin-top: 50px;
+  font-size: 12px;
+  color: #666;
+}
+
+/* --- 7. RESPONSIVE --- */
+@media (max-width: 1024px) {
+  .mainContent {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+  .footerContainer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .footerTitle::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .socialGroup {
+    justify-content: center;
+  }
+}
